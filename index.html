@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жұлдыз Архарбек — Жеке Портфолио</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Негізгі мәзір">
+      <a href="#home" class="logo">Juldyz.dev</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Мәзірді ашу" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Өзім туралы</a></li>
+        <li><a href="#projects">Жобалар</a></li>
+        <li><a href="#skills">Дағдылар</a></li>
+        <li><a href="#contact">Байланыс</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Тақырыпты ауыстыру">🌙</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Сәлем, мен Жұлдызбын</h1>
+        <p>Компьютерлік ғылымдар студенті және болашақ Front-End / Веб-әзірлеуші.</p>
+        <a href="#projects" class="btn-primary">Жобаларымды көру</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>Өзім туралы</h2>
+      <p>
+        Мен заманауи, адаптивті және пайдаланушыға ыңғайлы веб-қосымшалар әзірлеумен айналысамын.
+        Негізгі бағыттарым: HTML5, CSS3, JavaScript, C#/.NET және UX/UI негіздері.
+      </p>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Жобалар</h2>
+      <div class="filter-buttons" role="group" aria-label="Жобаларды сүзгілеу">
+        <button class="filter-btn active" type="button" data-filter="all">Барлығы</button>
+        <button class="filter-btn" type="button" data-filter="web">Веб-сайттар</button>
+        <button class="filter-btn" type="button" data-filter="app">Қосымшалар</button>
+      </div>
+      <div class="projects-grid">
+        <article class="card" data-category="web">
+          <h3>Travel.kz</h3>
+          <p>Қазақстанның туристік бағыттарына (мысалы, Көлсай көлдері) арналған брондау сайты.</p>
+          <span class="tag">HTML / CSS / JS</span>
+        </article>
+        <article class="card" data-category="app">
+          <h3>EventEase</h3>
+          <p>Жергілікті іс-шараларды іздеу, тіркелу және қатысуды бақылауға арналған Blazor жобасы.</p>
+          <span class="tag">C# / Blazor</span>
+        </article>
+        <article class="card" data-category="web">
+          <h3>Жеке Портфолио</h3>
+          <p>W3C стандартына сай, мобильді құрылғыларға бейімделген жеке веб-парақша.</p>
+          <span class="tag">Responsive UI</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Дағдылар</h2>
+      <ul class="skills-list">
+        <li>HTML5 &amp; Семантикалық белгілеу</li>
+        <li>CSS3 (Flexbox, Grid, Media Queries)</li>
+        <li>JavaScript (DOM, Events)</li>
+        <li>Git &amp; GitHub</li>
+        <li>SQL &amp; Мәліметтер қоры</li>
+        <li>Figma &amp; UX/UI негіздері</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Байланыс</h2>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Аты-жөніңіз</label>
+        <input type="text" id="name" name="name" placeholder="Атыңызды енгізіңіз" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+
+        <label for="message">Хабарлама</label>
+        <textarea id="message" name="message" rows="4" placeholder="Хабарламаңызды жазыңыз" required></textarea>
+
+        <button type="submit" class="btn-primary">Жіберу</button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Жұлдыз Архарбек. Барлық құқықтар қорғалған.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
